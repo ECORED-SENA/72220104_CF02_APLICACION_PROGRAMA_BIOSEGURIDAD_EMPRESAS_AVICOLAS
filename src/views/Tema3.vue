@@ -83,8 +83,8 @@
                         img(src='@/assets/curso/temas/t3/img9.png', alt='' style="max-width: 500px").m-auto
       p.mb-5 Estos objetivos se desarrollan mediante principios que orientan la toma de decisiones:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-0
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-0
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -149,8 +149,8 @@
                     p.mb-0.text-center Gestionar los equipos, residuos y productos conforme a los procedimientos institucionales; aplicar las medidas de higiene establecidas; documentar la actividad y reportar cualquier condición, incidente o exposición que requiera seguimiento.
           p.mb-5 Algunas conductas pueden aumentar significativamente la exposición o generar contaminación. Por esta razón, deben quedar expresamente restringidas dentro de los procedimientos internos.
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-0
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-0
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -302,8 +302,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t3/img37.png", alt="" style="width: 320px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Personal capacitado").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Confirmar que las personas asignadas conozcan los peligros asociados con su función, las restricciones aplicables y los procedimientos institucionales correspondientes.
             .row(titulo="EPP disponible y en condiciones adecuadas").ajuste-cajaAcordion.ajuste-vineta
@@ -313,8 +313,8 @@
             .row(titulo="Productos identificados").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Confirmar que los recipientes conserven información legible que permita reconocer el producto y consultar sus datos de seguridad.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="HDS disponibles").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Asegurar que el personal autorizado pueda acceder a la información de seguridad requerida frente a actividades normales o situaciones de emergencia.
             .row(titulo="Control y señalización de áreas").ajuste-cajaAcordion.ajuste-vineta
@@ -356,8 +356,8 @@
         h2 3.5 Gestión de incidentes y mejoramiento continuo
       p.mb-5 Los incidentes, condiciones inseguras y desviaciones detectadas durante el seguimiento constituyen fuentes de información para fortalecer el SG-SST. Su análisis permite determinar causas, establecer acciones correctivas y evitar que situaciones similares se repitan. La gestión puede organizarse mediante los siguientes elementos:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8

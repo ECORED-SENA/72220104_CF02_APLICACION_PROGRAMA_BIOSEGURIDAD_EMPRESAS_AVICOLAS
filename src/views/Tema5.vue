@@ -119,8 +119,8 @@
           h3 Muestreo de superficies, equipos y utensilios
       p.mb-5 Las superficies y elementos presentes en áreas productivas pueden acumular materia orgánica o microorganismos cuando los procedimientos de limpieza y desinfección no producen el resultado esperado. El muestreo permite evaluar puntos seleccionados de acuerdo con el riesgo y comprobar el desempeño de los procedimientos sanitarios. Los métodos empleados deben ser apropiados para el análisis solicitado y estar definidos por el laboratorio o protocolo correspondiente. Las áreas de interés pueden organizarse según su función:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -222,8 +222,8 @@
         h2 5.3 Verificación de los protocolos
       p.mb-5 La verificación busca determinar si las actividades previstas dentro de los programas de bioseguridad y control de plagas se ejecutan de acuerdo con lo establecido. A diferencia del monitoreo de una plaga o de un parámetro sanitario, esta actividad se concentra en el cumplimiento de los procedimientos. Puede desarrollarse mediante inspecciones, revisión documental, auditorías internas y análisis de resultados. Los aspectos principales incluyen:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -275,8 +275,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t5/img29.png", alt="" style="width: 350px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Condiciones de limpieza").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Revisar acumulación de materia orgánica, residuos y otros factores que puedan favorecer contaminación o servir como fuente de alimento para plagas.
                 .row(titulo="Evidencias de plagas").ajuste-cajaAcordion.ajuste-vineta
@@ -286,8 +286,8 @@
                 .row(titulo="Puntos de control de roedores").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Revisar identificación, integridad y correspondencia con la ubicación documentada en el programa.
           .row.align-items-center.mb-0
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Sistema de agua").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Examinar condiciones generales, registros de tratamiento y resultados disponibles de seguimiento.
                 .row(titulo="Documentación").ajuste-cajaAcordion.ajuste-vineta
@@ -361,8 +361,8 @@
         h2 5.6 Gestión de hallazgos 
       p.mb-5 Cuando una inspección, un resultado de laboratorio o un monitoreo identifica una desviación, la respuesta debe orientarse primero a comprender la condición que originó el problema. La acción correctiva atiende una situación existente, mientras que la acción preventiva busca evitar que una condición similar aparezca o se extienda a otras áreas. Algunos ejemplos pueden organizarse de esta manera:
       .row.justify-content-center.mb-5
-        .col-xl-10
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in")
+        .col-xl-10(data-aos="zoom-in")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Evidencias de roedores").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Identificar puntos de ingreso, fuentes de alimento y refugio; revisar el estado de las barreras y los registros de monitoreo; ajustar las medidas del programa según los resultados obtenidos.
             .row(titulo="Resultado no conforme en agua").ajuste-cajaAcordion.ajuste-vineta

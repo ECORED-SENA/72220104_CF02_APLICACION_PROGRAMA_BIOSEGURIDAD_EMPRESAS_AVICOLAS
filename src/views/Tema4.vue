@@ -77,8 +77,8 @@
         h2 4.2 Tipos de registros
       p.mb-5 El CIP requiere diferentes formatos porque cada actividad genera información particular. No todos los registros cumplen la misma finalidad ni deben diligenciarse con igual frecuencia. Cada formato debe indicar claramente qué información se requiere, quién es responsable de consignarla y en qué momento debe actualizarse. Los principales registros pueden organizarse así:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -136,8 +136,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t4/img17.png", alt="" style="width: 350px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Legibilidad").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 La información debe poder interpretarse sin ambigüedad, tanto en formatos físicos como digitales. Las abreviaturas empleadas deben estar definidas cuando puedan generar confusión.
                 .row(titulo="Oportunidad").ajuste-cajaAcordion.ajuste-vineta
@@ -147,8 +147,8 @@
                 .row(titulo="Integridad").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Todos los campos aplicables deben quedar diligenciados. Cuando un campo no corresponda, debe utilizarse el criterio definido por la organización para evitar espacios sin explicación.
           .row.align-items-center.mb-0
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Identificación del responsable").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Debe quedar constancia de la persona que ejecutó o registró la actividad, según el formato establecido.
                 .row(titulo="Fecha y hora").ajuste-cajaAcordion.ajuste-vineta
@@ -214,11 +214,11 @@
           figure
             img(src='@/assets/curso/temas/t4/img19.png', alt='' style="width: 400px").m-auto
       .row.align-items-center.mb-3
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
-            .row(titulo="Programa de Control integrado de plagas").ajuste-cajaAcordion.ajuste-vineta
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
+            .row(titulo="Programa de control integrado de plagas").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Define objetivos, responsabilidades, criterios de seguimiento, métodos de control y lineamientos generales para la gestión de plagas.
-            .row(titulo="Procedimientos Operativos Estandarizados (POE)").ajuste-cajaAcordion.ajuste-vineta
+            .row(titulo="Procedimientos Operativos Estandarizados Sanitarios (POES)").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Describen de manera estructurada las actividades que deben desarrollarse, las responsabilidades y los criterios de control correspondientes.
             .row(titulo="Planos de ubicación de puntos de control").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permiten identificar espacialmente cebaderos, trampas u otros elementos de seguimiento y relacionarlos con los registros de inspección.
@@ -231,8 +231,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t4/img17.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Registros de intervenciones").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Conservan evidencia de las acciones realizadas y facilitan el análisis de su eficacia.
             .row(titulo="Hojas de Datos de Seguridad (HDS)").ajuste-cajaAcordion.ajuste-vineta
@@ -494,8 +494,8 @@
           h3 Análisis de la información y mejoramiento continuo
       p.mb-5 Los registros adquieren utilidad cuando la información consignada se analiza periódicamente. Acumular formatos sin revisar sus resultados limita su aporte al CIP y dificulta reconocer tendencias. El análisis debe permitir relacionar hallazgos con áreas, periodos, tipos de plaga, intervenciones y resultados obtenidos. Los principales usos de la información son:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -550,8 +550,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t4/img36.png", alt="" style="width: 350px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Limpieza y desinfección").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Fechas, áreas intervenidas y desviaciones que puedan explicar cambios en la presencia de insectos u otros organismos.
                 .row(titulo="Manejo de residuos").ajuste-cajaAcordion.ajuste-vineta
@@ -561,8 +561,8 @@
                 .row(titulo="Control de ingreso").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Movimientos de visitantes, vehículos o materiales que puedan relacionarse con eventos sanitarios determinados.
           .row.align-items-center.mb-5
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Capacitación").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Formación del personal responsable de inspecciones, registros, manejo de productos y reporte de hallazgos.
                 .row(titulo="SG-SST").ajuste-cajaAcordion.ajuste-vineta

@@ -103,8 +103,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img12.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Control de ingreso del personal").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Comprobar que el acceso se realice por los puntos definidos, que se cumplan las medidas sanitarias establecidas y que los registros requeridos se encuentren diligenciados. Registrar cumplimiento, hallazgos y acciones correctivas cuando correspondan.
             .row(titulo="Pediluvios en funcionamiento").ajuste-cajaAcordion.ajuste-vineta
@@ -116,8 +116,8 @@
             .row(titulo="Programa de control de plagas").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Revisar evidencias de actividad, registros de monitoreo, estado de barreras, puntos de control y resultados de las intervenciones realizadas.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Manejo adecuado de residuos").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Comprobar separación, almacenamiento temporal, retiro y condiciones de los lugares destinados para su manejo, especialmente cuando puedan convertirse en fuente de alimento o refugio para plagas.
             .row(titulo="Registros actualizados").ajuste-cajaAcordion.ajuste-vineta

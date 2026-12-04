@@ -80,8 +80,8 @@
       p Las acciones preventivas se orientan a intervenir condiciones que podrían generar una desviación antes de que esta se materialice. Se fundamentan en el análisis de riesgos, los antecedentes de la explotación, los resultados del monitoreo y las tendencias identificadas en los registros.
       p.mb-5 Su finalidad principal es disminuir la probabilidad de ocurrencia mediante controles aplicados sobre las causas o condiciones predisponentes. Algunos ejemplos se relacionan de la siguiente manera:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-0
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-0
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -132,8 +132,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t6/img16.png", alt="" style="width: 300px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Alta actividad de roedores").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Revisar integralmente las rutas de ingreso, fuentes de alimento, refugios, estado de barreras y resultados del monitoreo; posteriormente, ajustar las medidas del CIP según la causa identificada.
                 .row(titulo="Incremento de insectos").ajuste-cajaAcordion.ajuste-vineta
@@ -141,8 +141,8 @@
                 .row(titulo="Resultado no conforme en agua").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Revisar la fuente, el almacenamiento, el tratamiento y la distribución para establecer dónde se originó la alteración y definir las acciones correspondientes.
           .row.align-items-center.mb-5
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Equipos con condiciones sanitarias inadecuadas").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Analizar el procedimiento de limpieza, las condiciones del equipo y las responsabilidades asignadas antes de repetir la actividad.
                 .row(titulo="Registros incompletos").ajuste-cajaAcordion.ajuste-vineta
@@ -158,8 +158,8 @@
         h2 6.4 Contingencias
       p.mb-5 Una contingencia corresponde a un evento inesperado que puede afectar la bioseguridad, la salud animal, la seguridad de los trabajadores, el ambiente o la continuidad de las actividades productivas. La respuesta debe encontrarse previamente organizada mediante procedimientos que definan responsables, comunicación interna, recursos disponibles, criterios de escalamiento y coordinación con servicios externos cuando sea necesario. Las principales situaciones contempladas en el contenido pueden relacionarse así:
       .row.justify-content-center.mb-0
-        .col-xl-10
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in")
+        .col-xl-10(data-aos="zoom-in")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Derrame de una sustancia química").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Puede generar exposición y contaminación del área. La respuesta debe seguir el procedimiento institucional, la información de la HDS y el plan de emergencias.
             .row(titulo="Sospecha de intoxicación").ajuste-cajaAcordion.ajuste-vineta
@@ -177,8 +177,8 @@
         h2 6.5 Atención inicial frente a una posible exposición química 
       p.mb-5 Ante una posible exposición a productos químicos, la prioridad es suspender la actividad, evitar nuevas exposiciones y activar el procedimiento de emergencia establecido por la empresa. La atención debe basarse en la #[b Hoja de Datos de Seguridad (HDS)] y en las indicaciones del personal sanitario. No deben improvisarse medidas ni administrarse sustancias o medicamentos sin orientación profesional. Las vías de exposición requieren respuestas diferenciadas:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -252,8 +252,8 @@
           h3 Seguimiento del plan de mejoramiento
       p.mb-5 El seguimiento permite determinar si las acciones definidas fueron ejecutadas y si produjeron el cambio esperado. Una acción no debe considerarse cerrada únicamente porque se realizó la actividad programada. La evaluación debe relacionar cumplimiento, resultado y permanencia de la mejora. Los principales indicadores pueden organizarse de esta manera:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-0
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-0
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -394,14 +394,14 @@
                 h5 Figura 2.
                 span Ciclo PHVA
               figure(data-aos="zoom-in")
-                img(src='@/assets/curso/temas/t6/img28.svg', alt='Diagrama circular del ciclo PHVA con cuatro etapas: Planificar, Hacer, Verificar y Actuar, representadas en segmentos de colores azul, naranja, amarillo y verde.').m-auto
-            .col-xl-6
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
-                .row(titulo="Planear").ajuste-cajaAcordion.ajuste-vineta
+                img(src='@/assets/curso/temas/t6/img28.svg', alt='Diagrama circular del ciclo PHVA con cuatro etapas: planificar, hacer, verificar y actuar.').m-auto
+            .col-xl-6(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
+                .row(titulo="Planificar").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Identificar riesgos, analizar información histórica, establecer prioridades, definir objetivos y asignar recursos.
                 .row(titulo="Hacer").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Implementar procedimientos, medidas preventivas, actividades de capacitación y acciones definidas dentro del programa.
-                .row(titulo="Evaluar").ajuste-cajaAcordion.ajuste-vineta
+                .row(titulo="Verificar").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Analizar indicadores, inspecciones, resultados de monitoreo, registros y cumplimiento de las acciones implementadas.
                 .row(titulo="Actuar").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Ajustar procedimientos, corregir causas, fortalecer controles y actualizar la planificación según los resultados obtenidos.
@@ -414,8 +414,8 @@
           h3 Articulación entre mejoramiento y contingencias
       p.mb-5 El Plan de Mejoramiento y el Plan de Contingencias se relacionan, pero no deben confundirse. Una contingencia exige respuesta frente a un evento inmediato; posteriormente, la información obtenida puede originar acciones de mejoramiento destinadas a prevenir su repetición. Esta relación puede organizarse así:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -452,10 +452,10 @@
                 figure
                   img(src='@/assets/curso/temas/t6/img35.svg', alt='' style="max-width: 85px").m-auto
               .col-xl.mb-4.mb-lg-0
-                h4 Programa de Control Integrado de Plagas
-                p.mb-0 Se invita a leer el documento: #[b Programa de Control Integrado de Plagas: Legislación, Anexos Técnicos y Evaluación del Programa en Empresas Avícolas], donde se aborda la implementación y gestión del Control Integrado de Plagas (CIP) en empresas avícolas, incluyendo la normatividad sanitaria, ambiental y de seguridad laboral, las responsabilidades del personal, los formatos técnicos de seguimiento y los procesos de evaluación y mejora continua.
+                h4 Programa de control integrado de plagas
+                p.mb-0 Se invita a leer el documento: #[b Programa de control integrado de plagas: legislación, anexos técnicos y evaluación del programa en empresas avícolas], donde se aborda la implementación y gestión del control integrado de plagas (CIP) en empresas avícolas, incluyendo la normatividad sanitaria, ambiental y de seguridad laboral, las responsabilidades del personal, los formatos técnicos de seguimiento y los procesos de evaluación y mejora continua.
               .col-xl-2
-                a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_01_Programa_Control_Integrado_Plagas.pdf')" target="_blank" type="application/pdf")
+                a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexo_Programa_de Control_Integrado_de Plagas.pdf')" target="_blank" type="application/pdf")
                   span Descargar
                   i.fas.fa-file-download
 

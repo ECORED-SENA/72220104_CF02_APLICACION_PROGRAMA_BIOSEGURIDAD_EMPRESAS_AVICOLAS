@@ -165,8 +165,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img20.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Eficacia").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se relaciona con la capacidad del producto para actuar sobre la plaga objetivo dentro de las condiciones autorizadas. Debe valorarse junto con los resultados del monitoreo posterior.
             .row(titulo="Selectividad").ajuste-cajaAcordion.ajuste-vineta
@@ -176,8 +176,8 @@
             .row(titulo="Toxicidad").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permite reconocer los peligros potenciales para las personas y los animales. Debe interpretarse mediante la etiqueta, la HDS y la clasificación correspondiente.
       .row.align-items-center.mb-5
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+        .col-xl(data-aos="fade-right")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Compatibilidad").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se relaciona con las condiciones bajo las cuales un producto puede formar parte de un programa junto con otras medidas. No deben realizarse combinaciones que no estén expresamente autorizadas.
             .row(titulo="Estabilidad").ajuste-cajaAcordion.ajuste-vineta
@@ -335,8 +335,8 @@
         h2 2.6 Técnicas de aplicación dentro del programa de control
       p.mb-5 Las técnicas de aplicación se seleccionan según el tipo de plaga, las características del área y las condiciones autorizadas para cada producto. Su ejecución corresponde a personal capacitado y debe ajustarse a los procedimientos de la explotación y a la información del fabricante. Desde una perspectiva formativa, las técnicas incluidas en el material base pueden diferenciarse así:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-5
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-5
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -428,8 +428,8 @@
         h2 2.9 Transporte
       p.mb-5 El transporte debe conservar la integridad de los recipientes y evitar el contacto de los productos con alimentos, agua, personas no autorizadas u otros elementos susceptibles de contaminación. Las condiciones específicas dependen de la clasificación del producto y de los requisitos aplicables. Las prácticas generales incluidas en el material se relacionan así:
       .bg___carrusel
-        .px-5
-          SlyderF(columnas="col-lg-6 col-xl-4")(data-aos="zoom-in").mb-0
+        .px-5(data-aos="zoom-in")
+          SlyderF(columnas="col-lg-6 col-xl-4").mb-0
             .tarjeta.color-acento-botones.p-4
               .row.justify-content-center.mb-3
                 .col-8
@@ -474,8 +474,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t2/img20.png", alt="" style="width: 350px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Utilizar productos autorizados para el uso correspondiente").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Garantiza que la selección se realice dentro del marco sanitario aplicable y de acuerdo con la finalidad aprobada para cada producto.
                 .row(titulo="Fundamentar la intervención en el monitoreo").ajuste-cajaAcordion.ajuste-vineta
@@ -485,8 +485,8 @@
                 .row(titulo="Capacitar al personal").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Fortalece la interpretación de etiquetas y HDS, el reconocimiento de peligros, el uso correcto de EPP y el cumplimiento de los procedimientos internos.
           .row.align-items-center.mb-0
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-right")
+            .col-xl(data-aos="fade-right")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Mantener registros actualizados").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Permite documentar fecha, producto empleado, responsable, área intervenida, motivo de la intervención y resultados del seguimiento.
                 .row(titulo="Gestionar adecuadamente envases y residuos").ajuste-cajaAcordion.ajuste-vineta
