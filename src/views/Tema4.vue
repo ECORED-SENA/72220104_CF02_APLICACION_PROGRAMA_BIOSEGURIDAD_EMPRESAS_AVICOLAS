@@ -218,7 +218,7 @@
           AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Programa de control integrado de plagas").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Define objetivos, responsabilidades, criterios de seguimiento, métodos de control y lineamientos generales para la gestión de plagas.
-            .row(titulo="Procedimientos Operativos Estandarizados Sanitarios (POES)").ajuste-cajaAcordion.ajuste-vineta
+            .row(titulo="Prácticas Operativas Estandarizadas Sanitarias (POES)").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Describen de manera estructurada las actividades que deben desarrollarse, las responsabilidades y los criterios de control correspondientes.
             .row(titulo="Planos de ubicación de puntos de control").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Permiten identificar espacialmente cebaderos, trampas u otros elementos de seguimiento y relacionarlos con los registros de inspección.

@@ -354,7 +354,7 @@ export default {
         'producto destinado a prevenir, controlar o eliminar plagas.',
     },
     {
-      termino: 'POES',
+      termino: 'Prácticas Operativas Estandarizadas Sanitarias (POES)',
       significado:
         'describen de manera estructurada las actividades que deben desarrollarse, las responsabilidades y los criterios de control correspondientes',
     },
