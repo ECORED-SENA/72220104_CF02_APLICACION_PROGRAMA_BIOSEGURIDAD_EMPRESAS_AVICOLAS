@@ -23,7 +23,7 @@ export default {
       titulo: 'Cuestionario',
       introduccion:
         '<b>Objetivo:</b> identificar los conceptos clave relacionados con bioseguridad, control integrado de plagas, manejo responsable de plaguicidas, seguridad laboral, monitoreo y trazabilidad en empresas avícolas.',
-      barajarPreguntas: false,
+      barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
