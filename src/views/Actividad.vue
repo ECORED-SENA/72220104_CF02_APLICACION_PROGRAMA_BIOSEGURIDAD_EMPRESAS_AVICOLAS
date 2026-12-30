@@ -450,7 +450,7 @@ export default {
         {
           id: 13,
           texto:
-            'Qué técnica concentra el tratamiento en puntos previamente identificados como focos de actividad?',
+            '¿Qué técnica concentra el tratamiento en puntos previamente identificados como focos de actividad?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
